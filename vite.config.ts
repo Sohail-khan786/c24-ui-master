@@ -15,6 +15,21 @@ export default defineConfig({
           name: "c24_ui_buy_car",
           entry: "http://localhost:3001/remoteEntry.js",
         },
+        c24_ui_sell_car: {
+          type: "module",
+          name: "c24_ui_sell_car",
+          entry: "http://localhost:3002/remoteEntry.js",
+        },
+        c24_ui_servicing_car: {
+          type: "module",
+          name: "c24_ui_servicing_car",
+          entry: "http://localhost:3003/remoteEntry.js",
+        },
+        c24_ui_loans_for_car: {
+          type: "module",
+          name: "c24_ui_loans_for_car",
+          entry: "http://localhost:3004/remoteEntry.js",
+        },
       },
 
       shared: {

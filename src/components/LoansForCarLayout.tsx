@@ -1,11 +1,10 @@
 import { Spin } from "antd";
 import React, { Suspense } from "react";
 
+import { loadFederatedRemote } from "../federation/loadRemote";
+
 const LoansForCarApp = React.lazy(() =>
-  import("c24_ui_loans_for_car/LoansForCarApp").catch((err) => {
-    console.error("Failed to load LoansForCarApp:", err);
-    throw err;
-  }),
+  loadFederatedRemote("c24_ui_loans_for_car", "LoansForCarApp"),
 );
 
 const LoansForCarLayout = () => {

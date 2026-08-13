@@ -1,11 +1,10 @@
 import { Spin } from "antd";
 import React, { Suspense } from "react";
 
+import { loadFederatedRemote } from "../federation/loadRemote";
+
 const ServicingCarApp = React.lazy(() =>
-  import("c24_ui_servicing_car/ServicingCarApp").catch((err) => {
-    console.error("Failed to load ServicingCarApp:", err);
-    throw err;
-  }),
+  loadFederatedRemote("c24_ui_servicing_car", "ServicingCarApp"),
 );
 
 const ServicingCarLayout = () => {

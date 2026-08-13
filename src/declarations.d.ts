@@ -5,3 +5,11 @@ declare module "c24_ui_buy_car/BuyCar" {
 
   export default BuyCar;
 }
+
+declare module "c24_ui_buy_car/BuyCarApp" {
+  import { ComponentType } from "react";
+
+  const BuyCarApp: ComponentType;
+
+  export default BuyCarApp;
+}

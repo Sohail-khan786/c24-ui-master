@@ -1,24 +1,32 @@
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
-import heroImg from "./assets/hero.png";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Suspense, lazy } from "react";
+import { Spin } from "antd";
+import Home from "./pages/Home";
 import "./App.css";
-import BuyCarRemote from "./components/BuyCarRemote";
+
+const BuyCarLayout = lazy(() => import("./components/BuyCarLayout"));
 
 function App() {
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Host App 3</h1>
-          <BuyCarRemote />
-        </div>
-      </section>
-    </>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route
+          path="/buy/*"
+          element={
+            <Suspense
+              fallback={
+                <div className="flex items-center justify-center min-h-screen">
+                  <Spin size="large" tip="Loading cars module..." />
+                </div>
+              }
+            >
+              <BuyCarLayout />
+            </Suspense>
+          }
+        />
+      </Routes>
+    </Router>
   );
 }
 

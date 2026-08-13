@@ -14,66 +14,24 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
       <nav className="bg-white shadow-md">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
-          <h1 className="text-2xl font-bold text-indigo-600">
-            Car24 - Host App
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-center items-center mb-[100px]">
+          <h1 className="text-2xl font-bold text-indigo-600 text-center">
+            C24 - Host App
           </h1>
-          <div className="flex gap-4">
-            <Link to="/buy">
-              <Button type="primary" size="large" icon={<ShoppingOutlined />}>
-                Buy Cars
-              </Button>
-            </Link>
-            <Link to="/sell">
-              <Button size="large" icon={<FileTextOutlined />}>
-                Sell Cars
-              </Button>
-            </Link>
-            <Link to="/servicing">
-              <Button size="large" icon={<ToolOutlined />}>
-                Servicing
-              </Button>
-            </Link>
-            <Link to="/loan">
-              <Button size="large" icon={<CreditCardOutlined />}>
-                Loans
-              </Button>
-            </Link>
-          </div>
         </div>
       </nav>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <section className="text-center mb-16">
-          <div className="flex justify-center gap-8 mb-8">
-            <img
-              src={heroImg}
-              alt="Hero"
-              width="170"
-              height="179"
-              className="drop-shadow-lg"
-            />
-            <div className="flex gap-4">
-              <img
-                src={reactLogo}
-                alt="React logo"
-                width="100"
-                className="animate-spin"
-                style={{ animationDuration: "20s" }}
-              />
-              <img src={viteLogo} alt="Vite logo" width="100" />
-            </div>
-          </div>
-
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            Welcome to Car24
+            Welcome to C24 platform
           </h2>
-          <p className="text-xl text-gray-600 mb-8">
+          <p className="text-xl text-gray-600 mb-[40px]">
             Complete car marketplace using advanced Module Federation
             architecture
           </p>
 
-          <div className="flex justify-center">
+          <div className="flex justify-center mb-[100px]">
             <Space size="large" wrap>
               <Link to="/buy">
                 <Button
@@ -113,60 +71,6 @@ const Home = () => {
                 </Button>
               </Link>
             </Space>
-          </div>
-        </section>
-
-        <section className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-16">
-          <div className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
-            <div className="text-4xl mb-4">🛒</div>
-            <h3 className="text-xl font-bold text-gray-900 mb-2">Buy Cars</h3>
-            <p className="text-gray-600 mb-4">
-              Browse and purchase your dream car
-            </p>
-            <Link to="/buy">
-              <Button type="link" className="p-0">
-                Explore →
-              </Button>
-            </Link>
-          </div>
-
-          <div className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
-            <div className="text-4xl mb-4">💳</div>
-            <h3 className="text-xl font-bold text-gray-900 mb-2">Sell Cars</h3>
-            <p className="text-gray-600 mb-4">
-              Get the best value for your vehicle
-            </p>
-            <Link to="/sell">
-              <Button type="link" className="p-0">
-                Get Started →
-              </Button>
-            </Link>
-          </div>
-
-          <div className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
-            <div className="text-4xl mb-4">🔧</div>
-            <h3 className="text-xl font-bold text-gray-900 mb-2">Servicing</h3>
-            <p className="text-gray-600 mb-4">
-              Professional car maintenance services
-            </p>
-            <Link to="/servicing">
-              <Button type="link" className="p-0">
-                Book Service →
-              </Button>
-            </Link>
-          </div>
-
-          <div className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
-            <div className="text-4xl mb-4">💰</div>
-            <h3 className="text-xl font-bold text-gray-900 mb-2">Loans</h3>
-            <p className="text-gray-600 mb-4">
-              Affordable car financing options
-            </p>
-            <Link to="/loan">
-              <Button type="link" className="p-0">
-                Apply Now →
-              </Button>
-            </Link>
           </div>
         </section>
 

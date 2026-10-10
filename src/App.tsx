@@ -3,6 +3,8 @@ import { Suspense, lazy } from "react";
 import { Spin } from "antd";
 import Home from "./pages/Home";
 import "./App.css";
+import PocPage from "./pages/PocPage";
+import PaymentExamplePage from "./pages/PaymentExamplePage";
 
 const BuyCarLayout = lazy(() => import("./components/BuyCarLayout"));
 const SellCarLayout = lazy(() => import("./components/SellCarLayout"));
@@ -22,6 +24,8 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/poc" element={<PocPage />} />
+        <Route path="/payment-example" element={<PaymentExamplePage />} />
         <Route
           path="/buy/*"
           element={

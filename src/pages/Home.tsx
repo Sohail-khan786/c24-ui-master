@@ -67,6 +67,15 @@ const Home = () => {
                   Get Loan
                 </Button>
               </Link>
+              <Link to="/poc">
+                <Button
+                  size="large"
+                  className="px-8 py-6 text-lg"
+                  icon={<CreditCardOutlined />}
+                >
+                  POC Page
+                </Button>
+              </Link>
             </Space>
           </div>
         </section>

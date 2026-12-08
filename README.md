@@ -31,6 +31,13 @@ npm install
 npm run dev
 ```
 
+## Styling
+
+The host app uses Tailwind CSS v4. Its utilities are loaded from `src/index.css`
+with `@import "tailwindcss";`, and Tailwind automatically scans the project
+source files for class names. Add styling with Tailwind utility classes rather
+than custom CSS files or a legacy JavaScript Tailwind configuration.
+
 Start the apps in this order:
 
 1. c24-ui-buy-car

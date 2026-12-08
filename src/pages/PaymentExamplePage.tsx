@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 const PaymentExamplePage = () => {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-slate-50 font-sans antialiased text-slate-900">
       <main className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-16">
         <header className="mb-10 max-w-3xl">
           <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-indigo-600">
@@ -16,18 +16,13 @@ const PaymentExamplePage = () => {
             together in the C24 buying flow.
           </p>
         </header>
-        <br />
-        <br />
-
-        <section className="mb-10 overflow-hidden  bg-white shadow-sm">
+        <section className="mb-10 overflow-hidden bg-white shadow-sm">
           <div className="grid md:grid-cols-[1fr_auto] md:items-center">
             <div className="p-6 sm:p-8">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-indigo-700">
                 <span className="h-2 w-2 rounded-full bg-indigo-500" />
                 Reference
               </div>
-              <br />
-              <br />
               <h2 className="text-2xl font-bold tracking-tight text-slate-900">
                 Implementation diagram
               </h2>
@@ -57,8 +52,6 @@ const PaymentExamplePage = () => {
             </div>
           </div>
         </section>
-        <br />
-        <br />
 
         <section>
           <div className="mb-5">
@@ -86,7 +79,6 @@ const PaymentExamplePage = () => {
                 Frontend as it was sample project.
               </p>
             </div>
-            <br />
             <div className="rounded-2xl bg-white p-6 shadow-sm">
               <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-sm font-bold text-indigo-700">
                 01
@@ -102,7 +94,6 @@ const PaymentExamplePage = () => {
                 /buy/payment
               </Link>
             </div>
-            <br />
             <div className="rounded-2xl bg-white p-6 shadow-sm">
               <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-sm font-bold text-indigo-700">
                 02
@@ -121,7 +112,6 @@ const PaymentExamplePage = () => {
                 /buy/payment/status
               </Link>
             </div>
-            <br />
             <div className="rounded-2xl bg-white p-6 shadow-sm">
               <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-50 text-sm font-bold text-emerald-700">
                 03

@@ -1,4 +1,3 @@
-import { Button, Space } from "antd";
 import {
   ShoppingOutlined,
   ToolOutlined,
@@ -9,9 +8,9 @@ import { Link } from "react-router-dom";
 
 const Home = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+    <div className="min-h-screen bg-linear-to-br from-blue-50 to-indigo-100 font-sans antialiased">
       <nav className="bg-white shadow-md">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-center items-center mb-[100px]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-center items-center mb-25">
           <h1 className="text-2xl font-bold text-indigo-600 text-center">
             C24 - Host App
           </h1>
@@ -23,60 +22,49 @@ const Home = () => {
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
             Welcome to C24 platform
           </h2>
-          <p className="text-xl text-gray-600 mb-[40px]">
+          <p className="text-xl text-gray-600 mb-10">
             Complete car marketplace using advanced Module Federation
             architecture
           </p>
 
-          <div className="flex justify-center mb-[100px]">
-            <Space size="large" wrap>
-              <Link to="/buy">
-                <Button
-                  type="primary"
-                  size="large"
-                  className="px-8 py-6 text-lg"
-                  icon={<ShoppingOutlined />}
-                >
-                  Buy Cars
-                </Button>
+          <div className="flex justify-center mb-25">
+            <div className="flex flex-wrap justify-center gap-6">
+              <Link
+                to="/buy"
+                className="inline-flex items-center gap-2 rounded-md bg-indigo-600 px-8 py-6 text-lg font-medium text-white transition-colors hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              >
+                <ShoppingOutlined aria-hidden="true" />
+                Buy Cars
               </Link>
-              <Link to="/sell">
-                <Button
-                  size="large"
-                  className="px-8 py-6 text-lg"
-                  icon={<FileTextOutlined />}
-                >
-                  Sell Cars
-                </Button>
+              <Link
+                to="/sell"
+                className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              >
+                <FileTextOutlined aria-hidden="true" />
+                Sell Cars
               </Link>
-              <Link to="/servicing">
-                <Button
-                  size="large"
-                  className="px-8 py-6 text-lg"
-                  icon={<ToolOutlined />}
-                >
-                  Servicing
-                </Button>
+              <Link
+                to="/servicing"
+                className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              >
+                <ToolOutlined aria-hidden="true" />
+                Servicing
               </Link>
-              <Link to="/loan">
-                <Button
-                  size="large"
-                  className="px-8 py-6 text-lg"
-                  icon={<CreditCardOutlined />}
-                >
-                  Get Loan
-                </Button>
+              <Link
+                to="/loan"
+                className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              >
+                <CreditCardOutlined aria-hidden="true" />
+                Get Loan
               </Link>
-              <Link to="/poc">
-                <Button
-                  size="large"
-                  className="px-8 py-6 text-lg"
-                  icon={<CreditCardOutlined />}
-                >
-                  POC Page
-                </Button>
+              <Link
+                to="/poc"
+                className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+              >
+                <CreditCardOutlined aria-hidden="true" />
+                POC Page
               </Link>
-            </Space>
+            </div>
           </div>
         </section>
 

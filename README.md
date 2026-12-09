@@ -31,6 +31,13 @@ npm install
 npm run dev
 ```
 
+Cross-app HMR is enabled in the Module Federation Vite config. The npm scripts
+explicitly select `vite.config.ts` because TypeScript builds can emit a
+`vite.config.js`, which Vite would otherwise prefer. Keep the shell and each
+remote dev server running while developing; edits to a remote automatically
+reload the shell's browser tab without restarting its terminal. Restart each
+server once after updating these settings.
+
 ## Styling
 
 The host app uses Tailwind CSS v4. Its utilities are loaded from `src/index.css`

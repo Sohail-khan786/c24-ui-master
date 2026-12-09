@@ -5,9 +5,11 @@ import { federation } from "@module-federation/vite";
 export default defineConfig({
   plugins: [
     react(),
-
     federation({
       name: "c24_ui_master",
+      dev: {
+        remoteHmr: true,
+      },
 
       remotes: {
         c24_ui_buy_car: {

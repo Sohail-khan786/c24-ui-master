@@ -30,28 +30,28 @@ const Home = () => {
           <div className="flex justify-center mb-25">
             <div className="flex flex-wrap justify-center gap-6">
               <Link
-                to="/buy"
+                to="/buy/home"
                 className="inline-flex items-center gap-2 rounded-md bg-indigo-600 px-8 py-6 text-lg font-medium text-white transition-colors hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
               >
                 <ShoppingOutlined aria-hidden="true" />
                 Buy Cars
               </Link>
               <Link
-                to="/sell"
+                to="/sell/home"
                 className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
               >
                 <FileTextOutlined aria-hidden="true" />
                 Sell Cars
               </Link>
               <Link
-                to="/servicing"
+                to="/servicing/home"
                 className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
               >
                 <ToolOutlined aria-hidden="true" />
                 Servicing
               </Link>
               <Link
-                to="/loan"
+                to="/loan/home"
                 className="inline-flex items-center gap-2 rounded-md bg-white px-8 py-6 text-lg font-medium text-slate-900 shadow-sm ring-1 ring-slate-300 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
               >
                 <CreditCardOutlined aria-hidden="true" />
